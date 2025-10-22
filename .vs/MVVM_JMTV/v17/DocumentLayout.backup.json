@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|c:\\users\\joset\\onedrive\\escritorio\\4to cuatrimeste\\dam\\mvvm_jmtv\\mvvm\\viewsmodels\\comandosviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|solutionrelative:mvvm\\viewsmodels\\comandosviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|c:\\users\\joset\\onedrive\\escritorio\\4to cuatrimeste\\dam\\mvvm_jmtv\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|c:\\users\\joset\\onedrive\\escritorio\\4to cuatrimeste\\dam\\mvvm_jmtv\\mvvm\\views\\comandoview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|solutionrelative:mvvm\\views\\comandoview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|c:\\users\\joset\\onedrive\\escritorio\\4to cuatrimeste\\dam\\mvvm_jmtv\\mvvm\\views\\comandoview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|solutionrelative:mvvm\\views\\comandoview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|c:\\users\\joset\\onedrive\\escritorio\\4to cuatrimeste\\dam\\mvvm_jmtv\\mvvm\\views\\personview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|solutionrelative:mvvm\\views\\personview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|c:\\users\\joset\\onedrive\\escritorio\\4to cuatrimeste\\dam\\mvvm_jmtv\\mvvm\\views\\genteview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|solutionrelative:mvvm\\views\\genteview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|c:\\users\\joset\\onedrive\\escritorio\\4to cuatrimeste\\dam\\mvvm_jmtv\\mvvm\\views\\personview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|solutionrelative:mvvm\\views\\personview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|c:\\users\\joset\\onedrive\\escritorio\\4to cuatrimeste\\dam\\mvvm_jmtv\\mvvm\\viewsmodels\\personviewsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|solutionrelative:mvvm\\viewsmodels\\personviewsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|c:\\users\\joset\\onedrive\\escritorio\\4to cuatrimeste\\dam\\mvvm_jmtv\\mvvm\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|solutionrelative:mvvm\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|c:\\users\\joset\\onedrive\\escritorio\\4to cuatrimeste\\dam\\mvvm_jmtv\\mvvm\\views\\genteview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5851BF0C-346A-40B4-8475-F3B0CB324929}|MVVM_JMTV.csproj|solutionrelative:mvvm\\views\\genteview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 176,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ComandoView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Views\\ComandoView.xaml.cs",
+              "RelativeDocumentMoniker": "MVVM\\Views\\ComandoView.xaml.cs",
+              "ToolTip": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Views\\ComandoView.xaml.cs",
+              "RelativeToolTip": "MVVM\\Views\\ComandoView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T22:34:35.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "comandosViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Viewsmodels\\comandosViewModels.cs",
+              "RelativeDocumentMoniker": "MVVM\\Viewsmodels\\comandosViewModels.cs",
+              "ToolTip": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Viewsmodels\\comandosViewModels.cs*",
+              "RelativeToolTip": "MVVM\\Viewsmodels\\comandosViewModels.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T22:33:53.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ComandoView.xaml",
+              "DocumentMoniker": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Views\\ComandoView.xaml",
+              "RelativeDocumentMoniker": "MVVM\\Views\\ComandoView.xaml",
+              "ToolTip": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Views\\ComandoView.xaml",
+              "RelativeToolTip": "MVVM\\Views\\ComandoView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-22T22:32:17.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PersonView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Views\\PersonView.xaml.cs",
+              "RelativeDocumentMoniker": "MVVM\\Views\\PersonView.xaml.cs",
+              "ToolTip": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Views\\PersonView.xaml.cs",
+              "RelativeToolTip": "MVVM\\Views\\PersonView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T19:03:26.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GenteView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Views\\GenteView.xaml.cs",
+              "RelativeDocumentMoniker": "MVVM\\Views\\GenteView.xaml.cs",
+              "ToolTip": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Views\\GenteView.xaml.cs",
+              "RelativeToolTip": "MVVM\\Views\\GenteView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T19:27:23.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GenteView.xaml",
+              "DocumentMoniker": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Views\\GenteView.xaml",
+              "RelativeDocumentMoniker": "MVVM\\Views\\GenteView.xaml",
+              "ToolTip": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Views\\GenteView.xaml",
+              "RelativeToolTip": "MVVM\\Views\\GenteView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-17T19:24:27.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T19:06:03.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PersonView.xaml",
+              "DocumentMoniker": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Views\\PersonView.xaml",
+              "RelativeDocumentMoniker": "MVVM\\Views\\PersonView.xaml",
+              "ToolTip": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Views\\PersonView.xaml",
+              "RelativeToolTip": "MVVM\\Views\\PersonView.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-17T19:00:59.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PersonViewsModel.cs",
+              "DocumentMoniker": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Viewsmodels\\PersonViewsModel.cs",
+              "RelativeDocumentMoniker": "MVVM\\Viewsmodels\\PersonViewsModel.cs",
+              "ToolTip": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Viewsmodels\\PersonViewsModel.cs",
+              "RelativeToolTip": "MVVM\\Viewsmodels\\PersonViewsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:54:44.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "MVVM\\Models\\Person.cs",
+              "ToolTip": "C:\\Users\\joset\\OneDrive\\Escritorio\\4to Cuatrimeste\\DAM\\MVVM_JMTV\\MVVM\\Models\\Person.cs",
+              "RelativeToolTip": "MVVM\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T18:51:49.431Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
